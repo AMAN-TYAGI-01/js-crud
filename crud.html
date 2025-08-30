@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body onload="fetchdata ()">
+  search : <input type="text" oninput="search()" id="searchin">
+     <table  id="hii" border="" cellspacing="2px" cellpadding="2px" align="center">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>location</th>
+        <th>person</th>
+        <th>price</th>
+        <th>delete</th>
+        <th>edit</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Rows by js -->
+    </tbody>
+  </table>
+
+  
+    <!-- Edit form ka placeholder -->
+    <div id="formshow" >
+        <!-- JS will inject edit form here -->
+    </div>
+
+    <!-- sweet alert -->
+     <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="CRUD.JS"></script>
+</body>
+</html>
+

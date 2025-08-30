@@ -1,0 +1,36 @@
+{
+  "movieticket": [
+    {
+      "name": "khushi",
+      "age": "19",
+      "location": "indoere",
+      "person": "6",
+      "price": 500,
+      "id": "f526"
+    },
+    {
+      "id": "701b",
+      "name": "sam",
+      "age": "21",
+      "location": "rewa",
+      "person": "6",
+      "price": 500
+    },
+    {
+      "id": "5252",
+      "name": "riya",
+      "age": "35",
+      "location": "bhopal",
+      "person": "2",
+      "price": 500
+    },
+    {
+      "id": "cc60",
+      "name": "hh",
+      "age": "35",
+      "location": "ss",
+      "person": "1",
+      "price": 500
+    }
+  ]
+}
